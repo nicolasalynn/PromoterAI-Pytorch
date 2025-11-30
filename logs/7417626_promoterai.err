@@ -1,0 +1,685 @@
+wandb: Currently logged in as: nicolasalynn to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: setting up run m0hyesys
+wandb: Tracking run with wandb version 0.23.0
+wandb: Run data is saved locally in /tamir2/nicolaslynn/projects/PromoterAI/output/run_20251129_113322/wandb/run-20251129_113331-m0hyesys
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run desert-field-10
+wandb: ⭐️ View project at https://wandb.ai/nicolasalynn/promoterai
+wandb: 🚀 View run at https://wandb.ai/nicolasalynn/promoterai/runs/m0hyesys
+[rank1]:W1129 11:35:16.834000 23051032762176 torch/_logging/_internal.py:1013] [0/0] Profiler function <class 'torch.autograd.profiler.record_function'> will be ignored
+[rank2]:W1129 11:35:27.632000 23140768728896 torch/_logging/_internal.py:1013] [0/0] Profiler function <class 'torch.autograd.profiler.record_function'> will be ignored
+[rank0]:W1129 11:36:23.331000 22947969255232 torch/_logging/_internal.py:1013] [0/0] Profiler function <class 'torch.autograd.profiler.record_function'> will be ignored
+[rank3]:W1129 11:36:48.096000 23361327363904 torch/_logging/_internal.py:1013] [0/0] Profiler function <class 'torch.autograd.profiler.record_function'> will be ignored
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000c995c1fdb00000078'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+OSError: [Errno 16] Device or resource busy: '.nfs00000011adbe42f30000007a'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000ea352c36c00000079'
+OSError: [Errno 16] Device or resource busy: '.nfs0000001083c85aa300000077'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000136692c2690000007b'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000e1bdaf5f40000007d'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000129e8a5ff20000007c'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000126a21405f0000007e'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000145cda9d7600000082'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000139b97fbba00000080'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000d59321c6b00000081'
+OSError: [Errno 16] Device or resource busy: '.nfs000000106d3856790000007f'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000111eb44bfd00000083'
+OSError: [Errno 16] Device or resource busy: '.nfs0000000f96b99ff800000084'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000f3adce5dc00000086'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000000db527bfe500000085'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs00000015a793ca9500000089'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+OSError: [Errno 16] Device or resource busy: '.nfs000000139b9a2bf600000088'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+OSError: [Errno 16] Device or resource busy: '.nfs00000011aef3a3da00000087'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000169402fef20000008a'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs00000014a11c27e80000008d'
+OSError: [Errno 16] Device or resource busy: '.nfs000000111ed16bd20000008b'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000162122fbe50000008e'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000129eff6e9f0000008c'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000145cee3a6a00000091'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000152db2e3d70000008f'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000126a23314000000090'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000136698cc7e00000092'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000170b936c4200000094'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000179c9ecd2100000093'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+OSError: [Errno 16] Device or resource busy: '.nfs0000001830dfb5c400000095'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs00000018c1c7abb300000096'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002f222df7e100000098'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002e9326b3e60000009a'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002dac932d9200000097'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002fa00f841200000099'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+Traceback (most recent call last):
+OSError: [Errno 16] Device or resource busy: '.nfs0000002a8a1bce8e0000009d'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002a074b83e70000009b'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002d221e2d4c0000009c'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002ba1b6d5c60000009e'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002b23ba3bdf000000a0'
+OSError: [Errno 16] Device or resource busy: '.nfs0000002c2786edf6000000a1'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+Traceback (most recent call last):
+OSError: [Errno 16] Device or resource busy: '.nfs0000002e2944f19b000000a2'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs0000002ca01819bf0000009f'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs00000032b9c411b0000000a6'
+Traceback (most recent call last):
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+OSError: [Errno 16] Device or resource busy: '.nfs000000302e62b1ab000000a3'
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs000000311ba121e9000000a4'
+Traceback (most recent call last):
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 300, in _run_finalizers
+    finalizer()
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 224, in __call__
+    res = self._callback(*self._args, **self._kwargs)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/multiprocessing/util.py", line 133, in _remove_temp_dir
+    rmtree(tempdir)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 725, in rmtree
+    _rmtree_safe_fd(fd, path, onerror)
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 681, in _rmtree_safe_fd
+    onerror(os.unlink, fullname, sys.exc_info())
+  File "/tamir2/nicolaslynn/home/miniconda3/envs/genomics_dl310/lib/python3.10/shutil.py", line 679, in _rmtree_safe_fd
+    os.unlink(entry.name, dir_fd=topfd)
+OSError: [Errno 16] Device or resource busy: '.nfs00000030d322a979000000a5'
+[2025-11-30T16:38:35.910] error: *** JOB 7417626 ON compute-0-300 CANCELLED AT 2025-11-30T16:38:35 DUE TO PREEMPTION ***

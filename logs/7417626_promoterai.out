@@ -1,0 +1,27 @@
+Training WITHOUT MLM objective (track only)
+============================================
+Configuration:
+  TSS file:     /tamir2/nicolaslynn/projects/PromoterAI/data/annotation/tss_hg38.tsv
+  FASTA file:   /tamir2/nicolaslynn/data/genomes/grch38/full/hg38.fa
+  Bigwig file:  /tamir2/nicolaslynn/projects/PromoterAI/data/bigwig/bigwig_paths.tsv
+  Output dir:   /tamir2/nicolaslynn/projects/PromoterAI/output/run_20251129_113322
+  GPUs:         4
+============================================
+Detected 4 GPUs
+Training PromoterAI without MLM
+Distributed: True, World size: 4
+Device: cuda:0
+Wandb initialized: https://wandb.ai/nicolasalynn/promoterai/runs/m0hyesys
+Train samples: 227761, Val samples: 8371
+Number of tracks: 498
+Compiling model with torch.compile()...
+Model parameters: 204.8M
+Using gradient checkpointing (saves memory)
+Using automatic mixed precision (AMP)
+Gradient accumulation: 4 steps, effective batch size: 128
+Epoch 1/100 | LR: 1.00e-04 | WD: 1.00e-03 | Train Loss: 0.2509 (track: 0.2509, mlm: 0.0000) | Val Loss: 0.3122 (track: 0.3122, mlm: 0.0000)
+  -> New best model saved!
+Epoch 2/100 | LR: 2.00e-04 | WD: 2.00e-03 | Train Loss: 0.2453 (track: 0.2453, mlm: 0.0000) | Val Loss: 0.3019 (track: 0.3019, mlm: 0.0000)
+  -> New best model saved!
+Epoch 3/100 | LR: 3.00e-04 | WD: 3.00e-03 | Train Loss: 0.2426 (track: 0.2426, mlm: 0.0000) | Val Loss: 0.2994 (track: 0.2994, mlm: 0.0000)
+  -> New best model saved!
